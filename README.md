@@ -25,5 +25,3 @@
 </picture>
 
 <a href="https://github.com/harshraj423">GitHub</a>
-
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=harshraj423">GitSkins</a></sub>
